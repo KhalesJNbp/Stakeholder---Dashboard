@@ -1,0 +1,5 @@
+Risk,Probability (1–5),Impact (1–5),Exposure Score
+Data Migration Failure,4,5,20
+Low User Adoption,3,4,12
+Integration Issues,3,3,9
+Vendor Support Gaps,2,3,6

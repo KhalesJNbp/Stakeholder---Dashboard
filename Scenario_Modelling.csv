@@ -1,0 +1,4 @@
+Scenario,Migration_Duration_Days,Adoption_Rate,Estimated_Savings_£
+Base Case,60,1.0,100000
+Double Migration Time,120,1.0,100000
+20% Fewer Users,60,0.8,80000
